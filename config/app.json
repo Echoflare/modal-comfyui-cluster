@@ -7,6 +7,8 @@
   "python_version": "3.12",
   "rebuild_on_deploy": false,
   "gpu_type": "T4",
+  "region": null,
+  "routing_region": null,
   "num_instances": 1,
   "timeout": 3600,
   "scaledown_window": 3600,

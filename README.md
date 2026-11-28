@@ -33,6 +33,8 @@
   "python_version": "3.12", // 集群镜像的Python环境版本 (设为"auto"可自动对齐本地Python版本)
   "rebuild_on_deploy": false, // 是否在每次部署的时候都重新构建镜像
   "gpu_type": "T4", // GPU类型: T4、L4、A10、A100、... (查看 https://modal.com/docs/guide/gpu 的 Specifying GPU type 条目)
+  "region": "us-east", // 容器运行区域 (查看 https://modal.com/docs/guide/region-selection#container-region-options)
+  "routing_region": "us-east", // 输入/输出路由区域，仅首次部署可设置 (查看 https://modal.com/docs/guide/region-selection#specifying-a-routing-region)
   "num_instances": 1, // GPU实例数量 (控制ComfyUI实例数量，注意: 数量大于1的实例数量需要序列化传输闭包函数，"python_version"必须与本地Python版本相同)
   "timeout": 3600, // 任务超时时间 (运行超过指定时间后会关停容器)
   "scaledown_window": 3600, // 空闲回收时间 (无请求后等待多久自动关闭容器)

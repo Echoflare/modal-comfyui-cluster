@@ -33,6 +33,8 @@ Controls the container environment (GPU type, concurrency, timeout, etc.).
   "python_version": "3.12", // Cluster image Python version (set to "auto" to automatically align with local Python version)
   "rebuild_on_deploy": false, // Whether to rebuild the image on every deployment
   "gpu_type": "T4", // GPU type: T4, L4, A10, A100, ... (See https://modal.com/docs/guide/gpu under Specifying GPU type)
+  "region": "us-east", // Container region (See https://modal.com/docs/guide/region-selection#container-region-options)
+  "routing_region": "us-east", // Input/output routing region, fixed at initial deployment (See https://modal.com/docs/guide/region-selection#specifying-a-routing-region)
   "num_instances": 1, // Number of GPU instances (Controls ComfyUI instance count. Note: If >1, closure functions must be serialized, and "python_version" must match local version)
   "timeout": 3600, // Task timeout (Container will be shut down if running exceeds the specified time)
   "scaledown_window": 3600, // Idle timeout (Container will be shut down if idle exceeds the specified time)
