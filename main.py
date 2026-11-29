@@ -125,8 +125,7 @@ if Path("upload").exists():
 
 image = image.run_commands(f"rm -rf {posixpath.join(comfyui_path, 'output')}")
 
-if comfyui_cfg.get("update_on_deploy", False):
-    image = image.run_commands("comfy update comfy && comfy node update all || true", force_build=True)
+image = image.run_commands("comfy update comfy && comfy node update all || true", force_build=comfyui_cfg.get("update_on_deploy", False))
 
 image = image.add_local_file("config/persistence.json", remote_path="/root/config/persistence.json", copy=True)
 
